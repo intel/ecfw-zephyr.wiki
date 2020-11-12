@@ -11,4 +11,4 @@ Supported Hardware
 EC FW application modules
 
 Visit  documentation for getting started guide
-https://otcshare.github.io/ecfw-zephyr/index.html
+https://intel.github.io/ecfw-zephyr/index.html
